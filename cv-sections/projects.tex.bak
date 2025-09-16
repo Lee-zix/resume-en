@@ -1,0 +1,77 @@
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+
+\cvsection{Projects}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{cventries}
+
+%------------------------------------------------
+
+\cvproject
+{Structured decorrelation constraint on convolutional networks} % Job title
+%{Laboratoire d'Informatique Gaspard-Monge (LIGM)} % Organization
+%{Paris, France} % Location
+{Oct. 2015 - Apr. 2016} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Problem: the hidden layers of current CNNs tend to learn redundant features due to the co-adaptions between the neurons. }
+\item{Proposed a novel regularizer to reduce the co-adaptions explicitly and leverage the coherent structures between the neurons, enforcing the network to learn structured and decorrelated representations.}
+\item {Promoted the performance by over {\textbf{6\%}} compared to the network without any regularizer, by over {\textbf{4\%}} compared with Dropout.}
+\end{cvitems}
+}
+
+
+
+\cvproject
+{Weakly supervised semantic segmentation with convolutional neural networks} % Job title
+%{Zhejiang University} % Organization
+%{Hangzhou, China} % Location
+{Jun. 2015 - Oct. 2016} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Problem: CNNs have achieved great success on image segmentation with pixel level supervision, which is expensive to obtain.}
+\item {Developed CNN-based weakly supervised segmentation methods, to classify the pixels with only the image level labels.}
+\end{cvitems}
+}
+
+\cvproject
+{Rich and robust feature pooling for unsupervised feature learning} % Job title
+%{Zhejiang University} % Organization
+%{Hangzhou, China} % Location
+{Feb. 2015 - Jun. 2015} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Proposed a novel pooling method improved from the conventional Max and Average pooling, that leverages the sparsity of features and can significantly reduce the impact of the noise.}
+\item {Extracted both local and global features, to learn rich representations in an unsupervised way.}
+\item {Achieved nearly {\textbf{4\%}} promotion on visual recognition tasks compared with Max and Average pooling.}
+%\item{Works have been published on IJCNN'16 and IEEE Transactions on Cybernetics. }
+\end{cvitems}
+}
+
+\cvproject
+{Deep unsupervised neural networks for feature representation} % Job title
+%{Zhejiang University} % Organization
+%{Hangzhou, China} % Location
+{Feb. 2014 - Feb. 2015} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Proposed a deep unsupervised network to learn deep feature representations from images without any labelling information.}
+\item {The network is constructed by stacking denoising auto-encoders convolutionally. It's trained layer-wisely to relieve gradient vanishing.}
+\item {The proposed network outperforms the convolutional unsupervised networks, with an over \textbf{10\%} promotion on some datasets.}
+\end{cvitems}
+}
+
+
+
+%------------------------------------------------
+
+
+
+%------------------------------------------------
+
+\end{cventries}

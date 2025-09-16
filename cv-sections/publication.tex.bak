@@ -1,0 +1,70 @@
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+
+\cvsection{Publications}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+\begin{cvskills}
+
+%------------------------------------------------
+
+\cvskill
+{{{ICDM'16}}} % Category
+{{{\underline{Wei Xiong}}}, Bo Du, Lefei Zhang and Dacheng Tao. \emph{\textbf{Regularizing Deep Convolutional Neural Networks with Structured}} }
+
+\cvskill
+{} % Category
+{\emph{\textbf{Decorrelation Constraint}}. Internatioinal Conference on Data Mining, 2016. \emph{accepted}.} % Skills} % Skills
+%------------------------------------------------
+
+\cvskill
+{ICDM'15} % Category
+{{{\underline{Wei Xiong}}}, Bo Du, Lefei Zhang, Dacheng Tao, etc. \emph{\textbf{R${^2}$FP: Rich and Robust Feature Pooling for Mining Visual Data}}. IEEE} % Skills
+
+\cvskill
+{} % Category
+{International Conference on Data Mining, pp. 469-478, 2015. (\emph{Regular paper, acceptance rate: 8.4\%})} % Skills
+
+
+
+\cvskill
+{IJCNN'16} % Category
+{{\underline{{Wei Xiong}}}, Bo Du, Lefei Zhang, Liangpei Zhang and Dacheng Tao. \emph{\textbf{Denoising Auto-Encoders toward Robust Unsup-}} } % Skills
+
+\cvskill
+{} % Category
+{\emph{\textbf{ervised Feature Representation}}. International Joint Conference on Neural Networks, 2016. (\emph{Accepted as Oral paper})}
+
+
+
+\cvskill
+{Journal} % Category
+{Bo Du, {\underline{{Wei Xiong}}}, Jia Wu, Lefei Zhang, Liangpei Zhang and Dacheng Tao. \emph{\textbf{Stacked Convolutional Denoising Auto-}}} % Skills
+
+\cvskill
+{}
+{\emph{\textbf{Encoders for Feature Representation}}. IEEE Transactions on Cybernetics, no.99, pp.1-11, 2016. (\emph{Influence Factor: 3.469. The ideas, experiments and writing are accomplished by myself. The first author is my supervisor.}) }
+
+
+\cvskill
+{Journal} % Category
+{{\underline{{Wei Xiong}}}, Lefei Zhang, Bo Du. \emph{\textbf{A Multilinear Discriminant Subspace Projection with Orthogonalization for Face}}} % Skills
+
+
+\cvskill
+{} % Category
+{\emph{\textbf{Recognition}}. Geomatics and Information Science of Wuhan University, vol. 40, no. 5, pp. 583-587, 2015. (\emph{EI})}
+
+%------------------------------------------------
+
+\end{cvskills}

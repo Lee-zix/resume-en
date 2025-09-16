@@ -1,0 +1,47 @@
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+
+\cvsection{Experience}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{cventries}
+
+%------------------------------------------------
+
+\cventry
+{Research Assistant} % Job title
+{Laboratoire d'Informatique Gaspard-Monge (LIGM)} % Organization
+{Paris, France} % Location
+{Jul. 2015 - Sep. 2015} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Work on the project of \textcolor[rgb]{0.25,0.50,0.50}{\textbf{\emph{``Scene understanding with Deep Learning''}}}. }
+\item {Focus on the problem of weakly supervised image semantic segmentation, which aims to classify image pixels using only the image-level label.}
+\end{cvitems}
+}
+
+
+
+\cventry
+{Research Assistant} % Job title
+{Zhejiang University} % Organization
+{Hangzhou, China} % Location
+{Jul. 2013 - Aug. 2013} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item {Develop the project of \textcolor[rgb]{0.25,0.50,0.50}{\textbf{\emph{``DRAPE: DRessing Any PErson''}}}, which allows 3D human bodies of any shape to be dressed in any pose in realtime. The algorithm is implemented with OpenCV, EIGEN and MATLAB.}
+%\item {Won the 2nd prize in final evaluation.}
+\end{cvitems}
+}
+
+%------------------------------------------------
+
+
+
+%------------------------------------------------
+
+\end{cventries}
